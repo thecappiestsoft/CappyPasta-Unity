@@ -4,6 +4,6 @@ Skrypty C# w edytorze jak Unity: 36 lekcji, od Start() i Update() po prefaby, ko
 
 🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – Unity na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-unity/)
 
-▶ **Uruchom w przeglądarce:** [thecappiestsoft.github.io/KapiPasta-Unity](https://thecappiestsoft.github.io/KapiPasta-Unity/)
+▶ **Uruchom w przeglądarce:** [app.cappysoft.pl/KapiPasta-Unity](https://app.cappysoft.pl/KapiPasta-Unity/)
 
 © 2026 [CappySoft.pl](https://cappysoft.pl) · licencja [MIT](LICENSE)
