@@ -1,4 +1,4 @@
-/* KapiPasta - Unity: interpreter podzbioru C# i mały „Unity” do nauki.
+/* CappyPasta - Unity: interpreter podzbioru C# i mały „Unity” do nauki.
    Kompilacja = parser + sprawdzanie typów (błędy jak w Unity: CS1002, CS0266…, po polsku).
    Uruchomienie = świat 2D w jednostkach Unity (oś Y w górę, środek ekranu = 0,0),
    Start/Update/FixedUpdate, wyzwalacze i kolizje, prefaby, korutyny, PlayerPrefs, SceneManager. */

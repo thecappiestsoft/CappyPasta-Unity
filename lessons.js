@@ -1,4 +1,4 @@
-/* KapiPasta - Unity: lekcje.
+/* CappyPasta - Unity: lekcje.
    Każda lekcja: scena (obiekty w jednostkach Unity), kod startowy, rozwiązanie wzorcowe
    i test, który kompiluje skrypt, uruchamia grę bez ekranu (z „wciśniętymi” klawiszami)
    i sprawdza ZACHOWANIE — każde działające rozwiązanie jest dobre. */
